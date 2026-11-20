@@ -440,6 +440,10 @@ export default function CommentsSection({
                   {content.length}/2000
                 </span>
 
+                <span className="text-xs text-slate-500 dark:text-slate-400">
+                  Press <kbd className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-xs font-semibold text-slate-700 dark:bg-slate-800 dark:text-slate-300">Enter</kbd> to post, <kbd className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-xs font-semibold text-slate-700 dark:bg-slate-800 dark:text-slate-300">Shift + Enter</kbd> for a new line.
+                </span>
+
                 <button
                   type="submit"
                   disabled={sending || !content.trim()}
