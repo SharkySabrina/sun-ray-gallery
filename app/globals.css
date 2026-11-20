@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  --background: linear-gradient(135deg, #000 0%, #37342d 55%, #877254 100%);
+  --foreground: #e9bd70;
+  --foreground-hover: #f2e8d5;
+  --button: #c99c4a;
+  --button-hover: #ddb45f;
+  --button-foreground: #1c2450;
+  --button-hover-foreground: #000000;
+  --card: #786966;
+  --card-foreground: #1c2450;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-foreground-hover: var(--foreground-hover);
+  --color-button: var(--button);
+  --color-button-hover: var(--button-hover);
+  --color-button-foreground: var(--button-foreground);
+  --color-button-hover-foreground: var(--button-hover-foreground);
+  --color-card: var(--card);
+  --color-card-colour: var(--card-foreground);
+  --font-sans: var(--font-cormorant-garamond);
+  --font-mono: var(--font-jebrains-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: linear-gradient(135deg, #000 0%, #37342d 55%, #877254 100%);
+    --foreground: #e9bd70;
+    --foreground-hover: #f2e8d5;
+    --button: #c99c4a;
+    --button-hover: #ddb45f;
+    --button-foreground: #1c2450;
+    --button-hover-foreground: #000000;
+    --card: #786966;
+    --card-foreground: #1c2450;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 100vh;
+}
